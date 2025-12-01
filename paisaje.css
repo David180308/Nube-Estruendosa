@@ -60,3 +60,28 @@ body {
         filter: drop-shadow(8px 8px 0 #0001) drop-shadow(0 0 50px #fff) brightness(10);
     }
 }
+
+.drop{
+    position: absolute;
+    top: 40px;
+    background-color: #05a2eb;
+    width: 2px;
+    height: 10px;
+    transform-origin: bottom;
+    animation: animate 2s linear infinite;
+}
+
+@keyframes animate {
+    0%{
+        transform: translateY(0) scaleY(1);
+    }
+    70%{
+        transform: translateY(360px) scaleY(1);
+    }
+    80%{
+        transform: translateY(360px) scaleY(0.2);
+    }
+    100%{
+        transform: translateY(360px) scaleY(0) scaleX(15);
+    }
+}
